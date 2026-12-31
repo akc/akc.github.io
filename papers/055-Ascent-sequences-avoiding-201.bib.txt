@@ -1,0 +1,7 @@
+@misc{Cl2026b,
+  author = {Anders Claesson},
+  title = {Ascent sequences avoiding {$201$}},
+  year = {2026},
+  note = {Preprint},
+  url = {https://akc.is/papers/055-Ascent-sequences-avoiding-201.pdf},
+}
